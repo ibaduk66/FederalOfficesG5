@@ -1,0 +1,21 @@
+id,name,latitude,longitude,verification_status,source
+1,Prime Minister's Office,33.724800,73.096700,Address-level only; exact OSM POI not confirmed,https://pmo.gov.pk
+2,Cabinet Division,33.7319246,73.0951485,Verified by named OSM Cabinet Secretariat result,https://cabinet.gov.pk
+3,Establishment Division,33.728700,73.094500,Address-level only; assigned to Pak Secretariat area,https://establishment.gov.pk
+4,Ministry of Foreign Affairs,33.7186686,73.1024313,Verified by named OSM office result,https://mofa.gov.pk
+5,Ministry of Interior,33.7341067,73.0942241,Verified by named OSM office result,https://moi.gov.pk
+6,Ministry of Finance,33.728900,73.092900,Address-level only; assigned to Federal Secretariat area,https://finance.gov.pk
+7,Ministry of Defence,33.729800,73.097500,Address-level only; assigned to G-5 Secretariat area,https://mod.gov.pk
+8,"Ministry of Planning, Development and Special Initiatives",33.729500,73.095800,Address-level only; assigned to Pak Secretariat area,https://plancomm.gov.pk
+9,Ministry of Information and Broadcasting,33.728000,73.094900,Address-level only; assigned to Cabinet Block area,https://moib.gov.pk
+10,Ministry of Climate Change and Environmental Coordination,33.7228241,73.0960757,Verified by named OSM building result,https://mocc.gov.pk
+11,Pakistan Secretariat,33.7295485,73.0935369,Verified by named OSM location result,https://pakistan.gov.pk
+12,Election Commission of Pakistan,33.7242418,73.0975493,Verified by named OSM building and official domain,https://ecp.gov.pk
+13,Federal Board of Revenue,33.7271645,73.0957465,Verified by named OSM amenity and official domain,https://fbr.gov.pk
+14,Ministry of Communications,33.722400,73.099400,Address-level only; exact OSM POI not confirmed,https://communications.gov.pk
+15,National Assembly of Pakistan,33.7301500,73.0969743,Verified by exact OSM government office result,https://na.gov.pk
+16,Supreme Court of Pakistan,33.7278087,73.0983467,Verified by exact OSM courthouse result,https://supremecourt.gov.pk
+17,Auditor General of Pakistan,33.7261374,73.0967260,Verified by exact OSM government office result,https://agp.gov.pk
+18,National Archives of Pakistan,33.7399622,73.0944114,Address-level only; OSM result is in F-5,https://archives.gov.pk
+19,Senate Secretariat,33.7305000,73.0972000,Address-level estimate in Parliament House area,https://senate.gov.pk
+20,Federal Ombudsman Secretariat,33.7310820,73.0813070,Verified by OSM secretariat result in F-6,https://mohtasib.gov.pk
