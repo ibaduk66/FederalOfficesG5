@@ -1,0 +1,17 @@
+{
+  "name": "islamabad-federal-ministries-webgis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dynamic Web GIS for federal ministries and departments in G-5, Islamabad",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}

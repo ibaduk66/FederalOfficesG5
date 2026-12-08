@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Islamabad Federal Ministries GIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display:swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 4 6 10v9c0 8.5 5.8 16 14 18 8.2-2 14-9.5 14-18v-9L20 4Zm0 5 9 4v6c0 5.8-3.7 11.2-9 13-5.3-1.8-9-7.2-9-13v-6l9-4Z"/><path d="M20 13v16M14 17h12M14 22h12"/></svg>
+      </div>
+      <div>
+        <p>Islamabad Civic Atlas</p>
+        <h1>Federal Ministries & Departments</h1>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span class="status"><i></i> G-5 Sector</span>
+      <button class="icon-button" id="locateButton" title="Find my location" aria-label="Find my location">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+        <input id="searchInput" type="search" placeholder="Search ministries or departments" aria-label="Search">
+        <kbd id="searchCount">20</kbd>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Secretariat">Secretariat</button>
+        <button class="filter" data-filter="Ministry">Ministry</button>
+        <button class="filter" data-filter="Commission">Commission</button>
+      </div>
+
+      <div class="list-heading">
+        <span id="resultLabel">20 locations</span>
+        <button id="resetButton">Reset view</button>
+      </div>
+      <div id="departmentList" class="department-list" aria-live="polite"></div>
+    </aside>
+
+    <section class="map-wrap" aria-label="Interactive map">
+      <div id="map"></div>
+      <div class="map-title">
+        <span>F-5</span>
+        <strong>G-5, Islamabad</strong>
+      </div>
+      <div class="map-legend">
+        <span><i class="legend-dot"></i> Federal office</span>
+        <span id="visibleCount">20 locations</span>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
